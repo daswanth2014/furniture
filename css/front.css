@@ -1,0 +1,299 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+.list ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 50px;
+    border: none;
+    background-color: #001f5b ;
+    
+    font-size: 25px;
+    padding: 20px 20px;
+    list-style: none;
+    margin-right: 100px;
+    min-width: 100%;
+    
+    
+}
+.list a{
+    text-decoration: none;
+    color: white;
+}
+.cart1{
+    margin-left: 100px;
+      
+}
+.btn{
+    border: none;
+    border-radius: 5px;
+    font-size: 30px;
+    background-color: yellow;
+    color: navy;
+}
+.img{
+    margin-right: 100px;
+
+}
+.number{
+    text-align: right;
+    margin-bottom: 30px;
+    color: navy;
+    font-size: larger;
+
+}
+.logo{
+    position: relative;
+    left: 0;
+    top: -60px;
+    
+}
+.ban{
+    margin-left: 100px;
+    height: 70Vh;
+    
+
+}
+.view{
+    font-size: 20px;
+    border: none;
+    color: #001f5b;
+    border-radius: 15px;
+    background-color: yellow;
+    padding: 10px;
+    margin-left: 100px;
+
+}
+.rightbar,h2{
+    text-align: right;
+    color: #001f5b;
+    position: relative;
+    top: -70px;
+    font-size: 50px;
+}
+.small{
+    font-size: 20px;
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+.date{
+    background-color: #001f5b;
+    color: white;
+    text-align: center;
+    height: 50px;
+    border: 2px solid grey;
+    }
+    .offer,ul{
+        display: flex;
+        
+        align-items: center;
+        text-align: center;
+        font-size: 40px;
+        background-color: #001f5b;
+        color: white;
+        padding: 10px 10px;
+        gap: 40px;
+        list-style: none;
+    }
+    .big{
+        text-align: center;
+        font-size: 30px;
+    }
+    .products{
+        background-color: #FFA02D;
+        line-height: 1.6;
+        border: 10px solid #FFA02D;
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        height: 40vh;
+    }
+    .font{
+     
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 10px;
+            padding: 5px ;
+            margin-bottom: 40px;
+            color: #001f5b;
+            font-size: larger;
+        }
+        .font,p{
+            font-size: 20px;
+        }
+        .grid1{
+            font-size: 40px;
+            color: black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+
+        }
+        .blue{
+            background-color: #001f5b;
+        }
+        .card{
+           display: grid;
+           grid-template-columns: repeat(4,1fr);
+           gap: 30px;
+           line-height: 1.6;
+           margin-bottom:40px ;
+           margin-right: 50px;
+           margin-left: 20px;
+           margin-top: 30px;
+        
+        
+           
+        }
+        .faq-section {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+            border-radius: 4px;
+            font-size: 14px;
+            line-height: 1.4;
+            margin-right: 10px;
+        }
+
+        .size {
+            margin-bottom: 40px;
+            font-size: 35px;
+            color: black;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            margin-top: 40px;
+        }
+
+        .faq-item {
+            margin-bottom: 10px;
+        }
+
+        .faq-item strong {
+            display: block;
+            margin-bottom: 3px;
+            line-height: 1.4;
+        }
+
+        .bold1 {
+            color: #001f5b;
+
+            border-radius: 2px solid blue;
+        }
+
+        .newsletter-wrap {
+            background: #ffffff;
+            padding: 30px 0 10px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .brands-row {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .brands-row span {
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .newsletter-box h3 {
+            font-size: 4rem;
+            margin-bottom: 5px;
+        }
+
+        .newsletter-box p {
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .newsletter-form {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .newsletter-form input {
+            padding: 20px 12px;
+            min-width: 260px;
+            border-radius: 25px;
+            border: 1px solid #ddd;
+            outline: none;
+            font-size: 13px;
+        }
+
+        .newsletter-form button {
+            padding: 10px 12px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            background: #f1c232;
+            font-weight: bold;
+            font-size: 13px;
+            text-transform: lowercase;
+        }
+
+
+        .site-footer {
+            background: #073763;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            padding: 25px 0;
+            font-size: 13px;
+        }
+
+        .footer-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .footer-col h4 {
+            margin-bottom: 10px;
+            font-size: 25px;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #ffffff;
+            text-decoration: none;
+            margin-bottom: 4px;
+        }
+
+        .footer-col a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-col p {
+            line-height: 1.4;
+            font-size: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .brands-row {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                text-align: left;
+                padding: 0 20px;
+            }
+        }
+    
+    
+    

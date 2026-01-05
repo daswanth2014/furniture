@@ -1,0 +1,267 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+                Roboto, sans-serif;
+        }
+
+
+
+        body {
+             font-family: Arial, Helvetica, sans-serif;
+            background: #f3f4f7;
+            color: #222;
+            width: 100%;
+
+            
+                }
+            nav {
+
+            
+            background-color: #001f5b;
+            color:white;
+            padding: 20px ;
+            
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        
+            margin-top: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li {
+            color: #edede8;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: flex;
+            transition: background-color 0.3s;
+            font-size: 24px;
+            margin-right: 40px;
+        }
+
+        nav li:hover {
+            color: #f1c232;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+        
+        }
+        .btn{
+            color: #f1c232;
+        }
+                nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 10px;
+            margin-right: 70px;
+        
+        }
+
+        nav li {
+            cursor: pointer;
+        }
+
+        nav li:hover {
+            text-decoration: underline;
+        }
+
+        .nav-icon{
+            cursor: pointer;
+         color: #f1c232;
+        
+        
+        }
+        .btn{
+            font-size: 20px;
+            border-radius: 10px;
+            border: 10px solid yellow;
+            display: inline-block;
+            
+        }
+        h2{
+            text-align: center;
+            font-size: 25px;
+        }
+        .container{
+            display: flex;
+            justify-content: space-between;
+            
+            padding: 30px;
+            font-size: 30px;
+            
+        }
+        .contact-form{
+            width: 50%;
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            border: 2px solid grey;
+        
+
+        }
+        .image{
+            width: 70%;
+            background-color: #f1c232;
+        }
+        .image img{
+            width: 100%;
+            height: auto;
+        
+        }
+        .btn{
+            color: #001f5b;
+        background-color: #f1c232;
+        
+            border-radius: 10px;
+        }
+        .size{
+            font-size: 25px;
+            width: 250px;
+            height: 100px;
+            line-height: 40px;
+
+        }
+        .address,h3{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            font-size: larger;
+            gap: 30px;
+        
+        }
+        p{
+            font-size: 30px;
+        }
+        .newsletter-wrap {
+            background: #ffffff;
+            padding: 30px 0 10px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .brands-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            
+        }
+
+        .brands-row span {
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .newsletter-box h3 {
+            font-size: 3rem;
+            margin-bottom: 5px;
+            text-align: center;
+            margin-left: 370px;
+        
+        }
+
+        .newsletter-box p {
+            font-size: 24px;
+            margin-bottom: 15px;
+            
+        }
+
+        .newsletter-form {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .newsletter-form input {
+            padding: 20px 12px;
+            min-width: 260px;
+            border-radius: 25px;
+            border: 1px solid #ddd;
+            outline: none;
+            font-size: 13px;
+        }
+
+        .newsletter-form button {
+            padding: 10px 12px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            background: #f1c232;
+            font-weight: bold;
+            font-size: 13px;
+            text-transform: lowercase;
+        }
+
+
+        .site-footer {
+            background: #073763;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            padding: 25px 0;
+            font-size: 13px;
+        }
+
+        .footer-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .footer-col h4 {
+            margin-bottom: 10px;
+            font-size: 25px;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #ffffff;
+            text-decoration: none;
+            margin-bottom: 4px;
+        }
+
+        .footer-col a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-col p {
+            line-height: 1.4;
+            font-size: 10px;
+        }
+        .footer-col1, p{
+            font-size: 20px;
+            
+        }
+
+         @media (max-width: 768px) {
+            .brands-row {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                text-align: left;
+                padding: 0 20px;
+            }
+        }
+        

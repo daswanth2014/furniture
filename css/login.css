@@ -1,0 +1,213 @@
+*{
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+     
+
+}
+
+nav ul {
+    list-style: none;
+    background-color: #001f5b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 20px;
+    font-size: 20px;
+    width: 100%;
+}
+
+nav li:hover{
+    color:yellow;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+.btn {
+    color: black;
+    background-color: yellow;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.login-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 700px;
+    font-size: 2rem;
+   
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #333;
+    font-size: 2rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+.login-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ffcc00; /* Approximate yellow color from image */
+    border: none;
+    border-radius: 4px;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.links {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.links a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.google-login {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.google-button {
+    width: 100%;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    color: #555;
+    cursor: pointer;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+        .newsletter-wrap {
+            background: #ffffff;
+            padding: 30px 0 10px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        .newsletter-box{
+            margin-left: 320px;
+            margin-bottom: 20px;
+        }
+           
+
+        
+
+        .newsletter-box h3 {
+            font-size: 4rem;
+            margin-bottom: 5px;
+        }
+
+        .newsletter-box p {
+            font-size: 24px;
+            margin-bottom: 15px;
+            margin-left: 50px;
+        }
+
+        .newsletter-form {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-left:80px ;
+        }
+
+        .newsletter-form input {
+            padding: 20px 12px;
+            min-width: 260px;
+            border-radius: 25px;
+            border: 1px solid #ddd;
+            outline: none;
+            font-size: 13px;
+        }
+
+        .newsletter-form button {
+            padding: 10px 12px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            background: #f1c232;
+            font-weight: bold;
+            font-size: 13px;
+            text-transform: lowercase;
+        }
+
+
+        .site-footer {
+            background: #073763;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            padding: 25px 0;
+            font-size: 13px;
+        }
+
+        .footer-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .footer-col h4 {
+            margin-bottom: 10px;
+            font-size: 25px;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #ffffff;
+            text-decoration: none;
+            margin-bottom: 4px;
+        }
+
+        .footer-col a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-col p {
+            line-height: 1.4;
+        }
+
+        @media (max-width: 768px) {
+            .brands-row {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                text-align: left;
+                padding: 0 20px;
+            }
+        }
